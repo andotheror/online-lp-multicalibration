@@ -1,12 +1,12 @@
 # Optimal Online Multicalibration in Lp for All p
 
-[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/optimal-online-multicalibration-in-lp-for-all-p.html) | [DOI](https://doi.org/10.5281/zenodo.25678296)
+[Paper](main.pdf) | [Paper page](https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.html) | [DOI](https://doi.org/10.5281/zenodo.25747254)
 
-Can an online forecaster control rare but misleading predictions without knowing which calibration error users care about?
+How can an online forecaster control large errors on rarely used predictions across many overlapping groups?
 
-For adversarial outcomes over T rounds, one algorithm controls every finite Lp swap multicalibration error simultaneously. For binary outcomes and polynomially many groups above a polylogarithmic threshold, the optimal normalized error is T^(−1/max(p,3)) up to logarithmic factors. A forecast initially serves a wide neighborhood that shrinks as it is reused, limiting the number of rarely visited values. On a simplex of fixed dimension d, the transition occurs at p = d+2. For large families the paper quantifies how much harder calibration becomes when the worst group can change with the forecast.
+Online multicalibration asks whether forecast errors cancel within each group and at each prediction value. A forecaster that opens new predictions only when needed attains normalized Lp error of order T^(-1/max{p, 3}) up to logarithmic factors over T adversarial rounds, simultaneously for all finite p ≥ 1. This rate is optimal for polynomially many groups above a polylogarithmic threshold, and the cumulative p-th power stops growing polynomially at p = 3. The analysis extends to vector outcomes and to group families accessed through online learners. Pooling evidence across forecast values gives a different guarantee from learning separately at each value for swap multicalibration.
 
-Keywords: online calibration, multicalibration, swap multicalibration, adversarial forecasting, multiclass prediction, group fairness
+Keywords: multicalibration, online forecasting, calibration error, swap multicalibration, adversarial prediction
 
 [Supplementary material](supplement.zip)
 
